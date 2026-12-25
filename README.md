@@ -53,8 +53,8 @@ The documents cover fixed deposits and wealth, payments and UPI, credit cards, s
 You need Python (3.12 is a safe choice) and a Gemini API key from Google AI Studio.
 
 ```powershell
-git clone <your-repo-url>
-cd <repo-folder>
+git clone https://github.com/RustySnake99/FinbaseRAG
+cd FinbaseRag
 python -m venv .venv
 .venv\Scripts\Activate.ps1        # macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
