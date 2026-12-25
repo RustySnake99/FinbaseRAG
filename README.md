@@ -54,7 +54,7 @@ You need Python (3.12 is a safe choice) and a Gemini API key from Google AI Stud
 
 ```powershell
 git clone https://github.com/RustySnake99/FinbaseRAG
-cd FinbaseRag
+cd FinbaseRAG
 python -m venv .venv
 .venv\Scripts\Activate.ps1        # macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
