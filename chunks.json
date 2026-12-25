@@ -1,0 +1,922 @@
+[
+  {
+    "document": "FinBase Fixed Deposits & Wealth Products Master Guidelines",
+    "file": "sample_1.pdf",
+    "section": "Cover",
+    "page": 1,
+    "text": "FinBase Fixed Deposits & Wealth Products Master Guidelines | Cover\nFinBase Fixed Deposits & Wealth Products Master Guidelines\nDocument Code: FB-POL-FDW-2026-V3\nEffective Date: October 1, 2026\nIssuing Authority: FinBase Wealth Management & Treasury Committee\nClassification: Official Customer Product Disclosure & Terms",
+    "id": "C0000"
+  },
+  {
+    "document": "FinBase Fixed Deposits & Wealth Products Master Guidelines",
+    "file": "sample_1.pdf",
+    "section": "Section 1: Fixed Deposit Tenures, Interest Rates, and Senior Citizen Advantage",
+    "page": 1,
+    "text": "FinBase Fixed Deposits & Wealth Products Master Guidelines | Section 1: Fixed Deposit Tenures, Interest Rates, and Senior Citizen Advantage\nSection 1: Fixed Deposit Tenures, Interest Rates, and Senior Citizen Advantage\nFinBase offers digital Fixed Deposits starting with a minimum deposit of ₹1,000 up to ₹50,00,000 per booking:\nTenure Bucket Regular Customer Rate (p.a.) Senior Citizen Rate (60+ yrs) Compounding Frequency\n7 days to 180 days 5.50% p.a. 6.00% p.a. At Maturity\n181 days to 364 days 6.25% p.a. 6.75% p.a. Quarterly Compounded\n1 year to less than 2 years 7.50% p.a. 8.00% p.a. Quarterly Compounded\n2 years to 3 years 7.25% p.a. 7.75% p.a. Quarterly Compounded\n3 years to 5 years 7.00% p.a. 7.50% p.a. Quarterly Compounded\n• Senior Citizen Rate Advantage: Senior citizen depositors aged 60 years and above are entitled to an additional interest rate of **0.50%\np.a.** across all deposit tenures.",
+    "id": "C0001"
+  },
+  {
+    "document": "FinBase Fixed Deposits & Wealth Products Master Guidelines",
+    "file": "sample_1.pdf",
+    "section": "Section 2: Premature Liquidation and Penalties",
+    "page": 2,
+    "text": "FinBase Fixed Deposits & Wealth Products Master Guidelines | Section 2: Premature Liquidation and Penalties\nSection 2: Premature Liquidation and Penalties\n• Premature Withdrawal Permitted: Customers may break or liquidate their Fixed Deposit at any time through the FinBase App.\n• Premature Penalty: A penalty of **1.00%** is deducted from the contracted interest rate applicable for the period the FD actually\nremained open.\n• 7-Day Minimum Holding Rule: If a Fixed Deposit is closed prematurely within 7 days from the booking date, **zero interest** is payable\nunder RBI regulations.",
+    "id": "C0002"
+  },
+  {
+    "document": "FinBase Fixed Deposits & Wealth Products Master Guidelines",
+    "file": "sample_1.pdf",
+    "section": "Section 3: Tax Deducted at Source (TDS) & Form 15G / 15H",
+    "page": 2,
+    "text": "FinBase Fixed Deposits & Wealth Products Master Guidelines | Section 3: Tax Deducted at Source (TDS) & Form 15G / 15H\nSection 3: Tax Deducted at Source (TDS) & Form 15G / 15H\n• TDS Threshold: TDS is deducted at 10% if the total annual interest income across all deposits exceeds ₹40,000 in a financial year\n(₹50,000 for senior citizens).\n• Non-PAN Penalty: If a valid PAN is not linked to the customer account, TDS is statutorily deducted at 20%.\n• Zero TDS Exemption (Form 15G/15H):\n• Depositors whose estimated total annual income is below the taxable threshold may submit Form 15G (for individuals below 60 years) or\nForm 15H (for senior citizens aged 60+) digitally via the FinBase App to avoid TDS deduction.",
+    "id": "C0003"
+  },
+  {
+    "document": "FinBase Fixed Deposits & Wealth Products Master Guidelines",
+    "file": "sample_1.pdf",
+    "section": "Section 4: FinBase Wealth — Mutual Funds & SIP",
+    "page": 2,
+    "text": "FinBase Fixed Deposits & Wealth Products Master Guidelines | Section 4: FinBase Wealth — Mutual Funds & SIP\nSection 4: FinBase Wealth — Mutual Funds & SIP\n• Direct Mutual Funds: FinBase Wealth provides access to over 1,500+ Direct Mutual Fund schemes with **0% distributor commission**.\n• Minimum Systematic Investment Plan (SIP): Start investing with as low as **₹100 per month**.\n• Redemption Turnaround: Redemption proceeds are credited directly to your FinBase Savings Account within T+1 to T+3 business\ndays depending on scheme category.",
+    "id": "C0004"
+  },
+  {
+    "document": "FinBase Fixed Deposits & Wealth Products Master Guidelines",
+    "file": "sample_1.pdf",
+    "section": "Section 5: FinBase Wealth — 24K Digital Gold and Silver",
+    "page": 2,
+    "text": "FinBase Fixed Deposits & Wealth Products Master Guidelines | Section 5: FinBase Wealth — 24K Digital Gold and Silver\nSection 5: FinBase Wealth — 24K Digital Gold and Silver\n• Purity & Storage: 24 Karat 99.9% pure digital gold backed by physical bullion stored in secure, insured vaults managed by\nMMTC-PAMP.\n• Minimum Purchase: Customers can buy digital gold starting from as low as **₹10**.\n• Physical Delivery: Digital gold balances can be redeemed into physical minted gold coins/bars starting at 1 gram, delivered securely to\nthe customer's doorstep.",
+    "id": "C0005"
+  },
+  {
+    "document": "FinBase Fixed Deposits & Wealth Products Master Guidelines",
+    "file": "sample_1.pdf",
+    "section": "Section 6: Wealth Portfolio Risk & Asset Management Standards 6",
+    "page": 2,
+    "text": "FinBase Fixed Deposits & Wealth Products Master Guidelines | Section 6: Wealth Portfolio Risk & Asset Management Standards 6\nSection 6: Wealth Portfolio Risk & Asset Management Standards 6\nStandard FB-WLTH-006 details customer risk profiling, asset allocation rebalancing, and SEBI compliance guidelines.\nAll investment recommendations are generated through algorithmically determined risk suitability scores.\n• Guideline 6.1: Systematic withdrawal plan (SWP) execution calendars.\n• Guideline 6.2: Capital gains statement generation for financial year-end tax filing.\n• Guideline 6.3: Sovereign Gold Bond (SGB) secondary market redemption protocols.\n• Guideline 6.4: Liquid fund instant redemption limit up to ₹50,000 per day.\n• Guideline 6.5: SEBI mandated risk-o-meter disclosures for high-volatility thematic funds.\n• Guideline 6.6: Asset management custody reconciliation with clearing corporations.\n• Guideline 6.7: Digital signature verification for high-net-worth portfolio mandates.\nAsset Class Min Investment Liquidity TAT Risk Category Custody Partner\nLarge Cap Equity MF ₹100 SIP T + 2 Days Very High CAMS / KFintech\nOvernight Liquid Fund ₹500 Lump Instant / T+1 Low CAMS\n24K Digital Gold ₹10 Instant Sell Moderate MMTC-PAMP Vault\nFixed Deposit (1-2 Yr) ₹1,000 Instant Break Nil (DICGC Insured) Partner Bank",
+    "id": "C0006"
+  },
+  {
+    "document": "FinBase Fixed Deposits & Wealth Products Master Guidelines",
+    "file": "sample_1.pdf",
+    "section": "Section 22: Explicit Product Exclusions & Unsupported Services Policy",
+    "page": 8,
+    "text": "FinBase Fixed Deposits & Wealth Products Master Guidelines | Section 22: Explicit Product Exclusions & Unsupported Services Policy\nSection 22: Explicit Product Exclusions & Unsupported Services Policy\nTo prevent customer confusion and combat financial scams, FinBase explicitly defines services that are strictly NOT offered or supported on\nits platform:\n• Cryptocurrency & Virtual Digital Assets: FinBase does **NOT** provide cryptocurrency trading, Bitcoin/Ethereum wallets, or virtual\ndigital asset exchange facilities.\n• Agricultural Property Loans: FinBase does **NOT** offer loans against agricultural farmland or rural mortgage loans.\n• Speculative Intraday Tips: FinBase does **NOT** provide daily stock market intraday calls, F&O options tips, or speculative trading\nadvice.\n• Unregulated Chit Funds / Ponzi Schemes: Strictly prohibited under compliance governance.\nCustomer support assistants must clearly state that these services are unsupported and unavailable in the FinBase knowledge base.",
+    "id": "C0007"
+  },
+  {
+    "document": "FinBase Fixed Deposits & Wealth Products Master Guidelines",
+    "file": "sample_1.pdf",
+    "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100) > Q001",
+    "page": 8,
+    "text": "FinBase Fixed Deposits & Wealth Products Master Guidelines | Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100) > Q001\nQ: What is the interest rate for senior citizens on a 1-year Fixed Deposit?\nA: Under Section 1, senior citizens (aged 60 and above) receive an extra 0.50% p.a. over the regular rate of 7.50% p.a., earning an effective rate of 8.00% p.a. on a 1 to 2-year FD.",
+    "id": "C0008"
+  },
+  {
+    "document": "FinBase Fixed Deposits & Wealth Products Master Guidelines",
+    "file": "sample_1.pdf",
+    "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100) > Q002",
+    "page": 8,
+    "text": "FinBase Fixed Deposits & Wealth Products Master Guidelines | Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100) > Q002\nQ: What penalty is charged if I break my Fixed Deposit before maturity?\nA: Under Section 2, a penalty of 1.00% is deducted from the applicable interest rate for the period the deposit actually ran. If closed within 7 days, zero interest is paid.",
+    "id": "C0009"
+  },
+  {
+    "document": "FinBase Fixed Deposits & Wealth Products Master Guidelines",
+    "file": "sample_1.pdf",
+    "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100) > Q003",
+    "page": 8,
+    "text": "FinBase Fixed Deposits & Wealth Products Master Guidelines | Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100) > Q003\nQ: How can I avoid TDS deduction on my fixed deposit interest earnings?\nA: Under Section 3, eligible customers whose annual total income is below the taxable threshold can submit Form 15G (or Form 15H for senior citizens) digitally in the FinBase App to prevent TDS.",
+    "id": "C0010"
+  },
+  {
+    "document": "FinBase Fixed Deposits & Wealth Products Master Guidelines",
+    "file": "sample_1.pdf",
+    "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100) > Q004",
+    "page": 9,
+    "text": "FinBase Fixed Deposits & Wealth Products Master Guidelines | Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100) > Q004\nQ: What is the minimum amount required to start a Mutual Fund SIP?\nA: Under Section 4, you can start a Mutual Fund Systematic Investment Plan (SIP) with as low as ₹100 per month with 0% distributor commission.",
+    "id": "C0011"
+  },
+  {
+    "document": "FinBase Fixed Deposits & Wealth Products Master Guidelines",
+    "file": "sample_1.pdf",
+    "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100) > Q005",
+    "page": 9,
+    "text": "FinBase Fixed Deposits & Wealth Products Master Guidelines | Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100) > Q005\nQ: What is the minimum amount to buy digital gold on FinBase?\nA: Under Section 5, you can purchase 24K 99.9% pure digital gold starting from as low as ₹10.",
+    "id": "C0012"
+  },
+  {
+    "document": "FinBase Fixed Deposits & Wealth Products Master Guidelines",
+    "file": "sample_1.pdf",
+    "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100) > Q006",
+    "page": 9,
+    "text": "FinBase Fixed Deposits & Wealth Products Master Guidelines | Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100) > Q006\nQ: Does FinBase offer cryptocurrency trading like Bitcoin or Ethereum?\nA: No. Under Section 22, FinBase explicitly does NOT offer cryptocurrency trading, Bitcoin wallets, or virtual digital asset exchange services.",
+    "id": "C0013"
+  },
+  {
+    "document": "FinBase Fixed Deposits & Wealth Products Master Guidelines",
+    "file": "sample_1.pdf",
+    "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100) > Q007",
+    "page": 9,
+    "text": "FinBase Fixed Deposits & Wealth Products Master Guidelines | Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100) > Q007\nQ: Can I apply for a loan against agricultural farmland?\nA: No. Under Section 22, FinBase does NOT provide agricultural property or farmland mortgage loans.",
+    "id": "C0014"
+  },
+  {
+    "document": "FinBase Fixed Deposits & Wealth Products Master Guidelines",
+    "file": "sample_1.pdf",
+    "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100) > Q008",
+    "page": 9,
+    "text": "FinBase Fixed Deposits & Wealth Products Master Guidelines | Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100) > Q008\nQ: Does FinBase give intraday stock market tips or options trading advice?\nA: No. Under Section 22, FinBase does NOT provide speculative intraday stock calls, F&O recommendations, or margin trading tips.",
+    "id": "C0015"
+  },
+  {
+    "document": "FinBase Fixed Deposits & Wealth Products Master Guidelines",
+    "file": "sample_1.pdf",
+    "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100) > Q009",
+    "page": 9,
+    "text": "FinBase Fixed Deposits & Wealth Products Master Guidelines | Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100) > Q009\nQ: What is the maximum amount I can deposit in a single Fixed Deposit?\nA: Under Section 1, the maximum deposit amount per single booking is ₹50,00,000 (50 Lakhs).",
+    "id": "C0016"
+  },
+  {
+    "document": "FinBase Fixed Deposits & Wealth Products Master Guidelines",
+    "file": "sample_1.pdf",
+    "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100) > Q010",
+    "page": 10,
+    "text": "FinBase Fixed Deposits & Wealth Products Master Guidelines | Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100) > Q010\nQ: Are deposits on FinBase insured?\nA: Yes, deposits booked with our RBI-scheduled partner banks are insured under the DICGC insurance scheme up to ₹5,00,000 per depositor.",
+    "id": "C0017"
+  },
+  {
+    "document": "FinBase Payments, UPI & Refund Settlement SOP",
+    "file": "sample_2.pdf",
+    "section": "Cover",
+    "page": 1,
+    "text": "FinBase Payments, UPI & Refund Settlement SOP | Cover\nFinBase Payments, UPI & Refund Settlement SOP\nDocument Code: FB-SOP-PAY-2026-V4\nEffective Date: October 1, 2026\nIssuing Authority: FinBase Payments & Settlement Compliance Division\nClassification: Standard Operating Procedure & Customer Dispute Terms",
+    "id": "C0018"
+  },
+  {
+    "document": "FinBase Payments, UPI & Refund Settlement SOP",
+    "file": "sample_2.pdf",
+    "section": "Section 1: UPI Limits and 24-Hour Security Cooling Period",
+    "page": 1,
+    "text": "FinBase Payments, UPI & Refund Settlement SOP | Section 1: UPI Limits and 24-Hour Security Cooling Period\nSection 1: UPI Limits and 24-Hour Security Cooling Period\n• Standard Daily UPI Limit: Up to ₹1,00,000 per calendar day across peer-to-peer (P2P) transfers.\n• Transaction Frequency Limit: Maximum 20 outbound UPI payments per rolling 24-hour window.\n• First 24-Hour Cooling Period Security Restriction:\n• Whenever a customer links a new bank account or resets their UPI PIN, NPCI security protocols enforce a strict cooling period.\n• Outward UPI payments are restricted to a maximum cumulative limit of ₹5,000 for the initial 24 hours following the PIN reset.\n• Full ₹1,00,000 daily limit automatically unlocks exactly 24 hours after PIN registration.",
+    "id": "C0019"
+  },
+  {
+    "document": "FinBase Payments, UPI & Refund Settlement SOP",
+    "file": "sample_2.pdf",
+    "section": "Section 2: Failed Transactions and Auto-Reversal Turnaround Time (TAT)",
+    "page": 1,
+    "text": "FinBase Payments, UPI & Refund Settlement SOP | Section 2: Failed Transactions and Auto-Reversal Turnaround Time (TAT)\nSection 2: Failed Transactions and Auto-Reversal Turnaround Time (TAT)\nWhen money is debited from a customer's account but the transaction fails or the beneficiary does not receive the credit:\n• Mandatory Auto-Reversal TAT: Under RBI and NPCI Harmonization of TAT guidelines, failed transactions must be automatically\nreversed and credited back to the customer's account within **T+2 business days** (where T is the transaction date).\n• Delayed Reversal Compensation:\n• If the reversal takes longer than T+2 business days, FinBase compensates the customer ₹100 per calendar day of delay.\n• Compensation is calculated from the expiry of the T+2 window until the exact credit date, deposited directly into the customer's account\nwithout requiring any manual claim submission.",
+    "id": "C0020"
+  },
+  {
+    "document": "FinBase Payments, UPI & Refund Settlement SOP",
+    "file": "sample_2.pdf",
+    "section": "Section 3: Merchant Disputes, Chargebacks, and Provisional Credit",
+    "page": 2,
+    "text": "FinBase Payments, UPI & Refund Settlement SOP | Section 3: Merchant Disputes, Chargebacks, and Provisional Credit\nSection 3: Merchant Disputes, Chargebacks, and Provisional Credit\n• Customers can dispute unauthorized, double, or incorrect merchant debits through the FinBase App under 'Transaction Details -> Report\nIssue' within 3 calendar days of transaction occurrence.\n• For eligible merchant disputes, provisional credit is credited to the customer's savings account within 7 working days while bank\narbitration proceeds.",
+    "id": "C0021"
+  },
+  {
+    "document": "FinBase Payments, UPI & Refund Settlement SOP",
+    "file": "sample_2.pdf",
+    "section": "Section 4: Payment Gateway Mechanics & Settlement Standards 4",
+    "page": 2,
+    "text": "FinBase Payments, UPI & Refund Settlement SOP | Section 4: Payment Gateway Mechanics & Settlement Standards 4\nSection 4: Payment Gateway Mechanics & Settlement Standards 4\nPayment SOP FB-PAY-MEC-004 details reconciliation across NPCI switches, partner bank sponsor gateways, and settlement nodes.\nEvery electronic message packet is verified with cryptographic checksums, SHA-256 HMAC tokens, and multi-rail failover redundancy.\n• Protocol 4.1: Auto-retry logic on temporary network timeout (HTTP 504 / U69 responses).\n• Protocol 4.2: Merchant QR dynamic payload parsing and BharatQR compatibility.\n• Protocol 4.3: Mandate execution retry schedule for recurring OTT and SIP debits.\n• Protocol 4.4: P2M refund settlement batches and NEFT fallback mechanisms.\n• Protocol 4.5: Regulatory reporting to RBI Central Payments Fraud Information Registry (CPFIR).\n• Protocol 4.6: Offline UPI 123Pay voice payments reconciliation standards.\n• Protocol 4.7: Cross-border UPI merchant transactions via NIPL international gateways.\nProtocol ID Response Code System Meaning Customer Message Action\nPAY-ERR-401 U16 Risk Threshold Exceeded Payment blocked for security Prompt Biometric Step-up\nPAY-ERR-402 U30 Beneficiary Bank Offline Beneficiary bank unreachable Retry in 15 mins\nPAY-ERR-403 U69 NPCI Timeout Processing payment Check status in 10 mins\nPAY-ERR-404 U88 Mandate Insufficient Balance Mandate debit bounced Levies standard bounce fee",
+    "id": "C0022"
+  },
+  {
+    "document": "FinBase Payments, UPI & Refund Settlement SOP",
+    "file": "sample_2.pdf",
+    "section": "Section 21: Master Auto-Reversal SLA and Compensation Matrix",
+    "page": 8,
+    "text": "FinBase Payments, UPI & Refund Settlement SOP | Section 21: Master Auto-Reversal SLA and Compensation Matrix\nSection 21: Master Auto-Reversal SLA and Compensation Matrix\nTransaction Scenario Regulatory SLA FinBase Standard SLA Customer Compensation if Delayed\nP2P UPI Failed Debit T + 1 Day T + 2 Business Days ₹100 per day beyond T+2\nP2M Merchant Online Debit Failed T + 5 Days T + 2 Business Days ₹100 per day beyond T+5\nATM Cash Not Dispensed T + 5 Days T + 2 Business Days ₹100 per day beyond T+5\nIMPS Technical Reversal Failure T + 1 Day T + 1 Business Day ₹100 per day beyond T+1\nPOS Card Transaction Failed T + 5 Days T + 3 Business Days ₹100 per day beyond T+5\nRecurring Mandate Auto-debit Error T + 2 Days T + 1 Business Day Immediate refund + fee waiver",
+    "id": "C0023"
+  },
+  {
+    "document": "FinBase Payments, UPI & Refund Settlement SOP",
+    "file": "sample_2.pdf",
+    "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100) > Q001",
+    "page": 9,
+    "text": "FinBase Payments, UPI & Refund Settlement SOP | Section 23: Payments & UPI FAQ Directory (Items 1 - 100) > Q001\nQ: My UPI transaction failed but money was deducted. When will I receive a refund?\nA: Under Section 2, failed UPI debits are automatically credited back within T+2 business days under RBI and NPCI guidelines.",
+    "id": "C0024"
+  },
+  {
+    "document": "FinBase Payments, UPI & Refund Settlement SOP",
+    "file": "sample_2.pdf",
+    "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100) > Q002",
+    "page": 9,
+    "text": "FinBase Payments, UPI & Refund Settlement SOP | Section 23: Payments & UPI FAQ Directory (Items 1 - 100) > Q002\nQ: What compensation is payable if my failed transaction refund is delayed?\nA: Under Section 2, if the auto-reversal exceeds T+2 business days, FinBase compensates you ₹100 per calendar day of delay directly into your account.",
+    "id": "C0025"
+  },
+  {
+    "document": "FinBase Payments, UPI & Refund Settlement SOP",
+    "file": "sample_2.pdf",
+    "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100) > Q003",
+    "page": 9,
+    "text": "FinBase Payments, UPI & Refund Settlement SOP | Section 23: Payments & UPI FAQ Directory (Items 1 - 100) > Q003\nQ: What is the UPI transfer limit during the first 24 hours of resetting my PIN?\nA: Under Section 1, there is a security cooling period restricting outward UPI payments to a maximum of ₹5,000 for the first 24 hours after a PIN reset.",
+    "id": "C0026"
+  },
+  {
+    "document": "FinBase Payments, UPI & Refund Settlement SOP",
+    "file": "sample_2.pdf",
+    "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100) > Q004",
+    "page": 9,
+    "text": "FinBase Payments, UPI & Refund Settlement SOP | Section 23: Payments & UPI FAQ Directory (Items 1 - 100) > Q004\nQ: What is the standard daily transaction limit for UPI payments?\nA: Under Section 1, the daily UPI limit is ₹1,00,000 or a maximum of 20 outbound transactions per rolling 24-hour window.",
+    "id": "C0027"
+  },
+  {
+    "document": "FinBase Payments, UPI & Refund Settlement SOP",
+    "file": "sample_2.pdf",
+    "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100) > Q005",
+    "page": 9,
+    "text": "FinBase Payments, UPI & Refund Settlement SOP | Section 23: Payments & UPI FAQ Directory (Items 1 - 100) > Q005\nQ: How do I raise a dispute for an unauthorized debit on my account?\nA: Under Section 3, you can dispute the transaction directly in the FinBase App under 'Transaction Details -> Report Issue' within 3 calendar days.",
+    "id": "C0028"
+  },
+  {
+    "document": "FinBase Payments, UPI & Refund Settlement SOP",
+    "file": "sample_2.pdf",
+    "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100) > Q006",
+    "page": 9,
+    "text": "FinBase Payments, UPI & Refund Settlement SOP | Section 23: Payments & UPI FAQ Directory (Items 1 - 100) > Q006\nQ: When do I get provisional credit for a disputed merchant transaction?\nA: Under Section 3, eligible disputed merchant transactions receive provisional credit within 7 business days while bank arbitration proceeds.",
+    "id": "C0029"
+  },
+  {
+    "document": "FinBase Payments, UPI & Refund Settlement SOP",
+    "file": "sample_2.pdf",
+    "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100) > Q007",
+    "page": 10,
+    "text": "FinBase Payments, UPI & Refund Settlement SOP | Section 23: Payments & UPI FAQ Directory (Items 1 - 100) > Q007\nQ: Can I cancel a completed UPI payment?\nA: No. UPI transactions are instant and irrevocable once completed. If sent to the wrong person, contact the recipient or file a wrong credit dispute.",
+    "id": "C0030"
+  },
+  {
+    "document": "FinBase Payments, UPI & Refund Settlement SOP",
+    "file": "sample_2.pdf",
+    "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100) > Q008",
+    "page": 10,
+    "text": "FinBase Payments, UPI & Refund Settlement SOP | Section 23: Payments & UPI FAQ Directory (Items 1 - 100) > Q008\nQ: Why did my UPI payment fail with response code U69?\nA: Response code U69 indicates a temporary network timeout between the switch and the beneficiary bank. Auto-reversal initiates within T+2 days if debited.",
+    "id": "C0031"
+  },
+  {
+    "document": "FinBase Payments, UPI & Refund Settlement SOP",
+    "file": "sample_2.pdf",
+    "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100) > Q009",
+    "page": 10,
+    "text": "FinBase Payments, UPI & Refund Settlement SOP | Section 23: Payments & UPI FAQ Directory (Items 1 - 100) > Q009\nQ: Does FinBase charge any fee for UPI transactions?\nA: No, FinBase does not charge any fee for peer-to-peer (P2P) or merchant (P2M) UPI transactions.",
+    "id": "C0032"
+  },
+  {
+    "document": "FinBase Payments, UPI & Refund Settlement SOP",
+    "file": "sample_2.pdf",
+    "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100) > Q010",
+    "page": 10,
+    "text": "FinBase Payments, UPI & Refund Settlement SOP | Section 23: Payments & UPI FAQ Directory (Items 1 - 100) > Q010\nQ: What is the maximum limit for a single UPI payment?\nA: Standard maximum limit per transaction is ₹1,00,000, subject to merchant category guidelines.",
+    "id": "C0033"
+  },
+  {
+    "document": "FinBase Credit Cards Comprehensive Handbook & Cardholder",
+    "file": "sample_3.pdf",
+    "section": "Cover",
+    "page": 1,
+    "text": "FinBase Credit Cards Comprehensive Handbook & Cardholder | Cover\nFinBase Credit Cards Comprehensive Handbook & Cardholder\nAgreement\nDocument Code: FB-POL-CC-2026-V5\nEffective Date: October 1, 2026\nIssuing Authority: FinBase Cards & Payments Governance Board\nClassification: Official Customer Product Terms & Cardholder Disclosure",
+    "id": "C0034"
+  },
+  {
+    "document": "FinBase Credit Cards Comprehensive Handbook & Cardholder",
+    "file": "sample_3.pdf",
+    "section": "Section 1: Introduction and Card Tiers Overview",
+    "page": 1,
+    "text": "FinBase Credit Cards Comprehensive Handbook & Cardholder | Section 1: Introduction and Card Tiers Overview\nSection 1: Introduction and Card Tiers Overview\nFinBase issues credit cards on the Visa and RuPay payment networks. This handbook outlines the contractual terms, charges, credit limits,\ngrace periods, and reward structures governing all card variants.",
+    "id": "C0035"
+  },
+  {
+    "document": "FinBase Credit Cards Comprehensive Handbook & Cardholder",
+    "file": "sample_3.pdf",
+    "section": "Section 1: Introduction and Card Tiers Overview > 1.1 FinBase Neo Credit Card (Lifetime Free)",
+    "page": 1,
+    "text": "FinBase Credit Cards Comprehensive Handbook & Cardholder | Section 1: Introduction and Card Tiers Overview > 1.1 FinBase Neo Credit Card (Lifetime Free)\n1.1 FinBase Neo Credit Card (Lifetime Free)\n• Joining & Renewal Fee: Lifetime Free (Zero joining fee, Zero annual fee forever).\n• Rewards & Cashback: Flat 1.0% unlimited cashback on all eligible retail POS and online e-commerce transactions.\n• Exclusions: Fuel purchases, wallet reload transactions, cash withdrawals, and government utility payments do not earn cashback.\n• Airport Lounge Access: No complimentary airport lounge access is included on the Neo tier.\n• Foreign Currency Markup: 3.50% on all cross-border and foreign currency transactions.",
+    "id": "C0036"
+  },
+  {
+    "document": "FinBase Credit Cards Comprehensive Handbook & Cardholder",
+    "file": "sample_3.pdf",
+    "section": "Section 1: Introduction and Card Tiers Overview > 1.2 FinBase Luxe Credit Card (Lifestyle & Travel)",
+    "page": 2,
+    "text": "FinBase Credit Cards Comprehensive Handbook & Cardholder | Section 1: Introduction and Card Tiers Overview > 1.2 FinBase Luxe Credit Card (Lifestyle & Travel)\n1.2 FinBase Luxe Credit Card (Lifestyle & Travel)\n• Joining & Annual Fee: ₹999 + 18% GST.\n• Annual Fee Waiver: The annual fee for subsequent years is 100% waived if the total annual card spend exceeds ₹1,20,000 in the\npreceding membership year.\n• Rewards: 2.0% cashback on online e-commerce transactions, 1.0% cashback on in-store offline POS swipes.\n• Airport Lounge Access: 4 complimentary domestic airport lounge visits per calendar year (strictly capped at 1 visit per calendar\nquarter).\n• Foreign Currency Markup Fee: Reduced markup of 1.50% on all international and foreign currency payments (industry standard is\n3.50%).",
+    "id": "C0037"
+  },
+  {
+    "document": "FinBase Credit Cards Comprehensive Handbook & Cardholder",
+    "file": "sample_3.pdf",
+    "section": "Section 1: Introduction and Card Tiers Overview > 1.3 FinBase Metal Credit Card (Ultra-Premium)",
+    "page": 2,
+    "text": "FinBase Credit Cards Comprehensive Handbook & Cardholder | Section 1: Introduction and Card Tiers Overview > 1.3 FinBase Metal Credit Card (Ultra-Premium)\n1.3 FinBase Metal Credit Card (Ultra-Premium)\n• Joining & Annual Fee: ₹4,999 + 18% GST.\n• Annual Fee Waiver: Waived upon crossing ₹5,00,000 in annual retail spending.\n• Rewards: 3.5% reward points on flights, hotels, fine dining, and international transactions; 1.5% on other retail categories.\n• Lounge Privileges: Unlimited complimentary domestic airport lounge access for primary cardholder, plus 4 complimentary international\nlounge visits per calendar year via Priority Pass.\n• Foreign Currency Markup Fee: Industry-leading 1.00% markup on international transactions.\n• Concierge: 24/7 global lifestyle and travel concierge desk.",
+    "id": "C0038"
+  },
+  {
+    "document": "FinBase Credit Cards Comprehensive Handbook & Cardholder",
+    "file": "sample_3.pdf",
+    "section": "Section 2: Credit Limit Assignment and Enhancement",
+    "page": 2,
+    "text": "FinBase Credit Cards Comprehensive Handbook & Cardholder | Section 2: Credit Limit Assignment and Enhancement\nSection 2: Credit Limit Assignment and Enhancement\n• Initial credit limits are determined based on bureau score, verifiable income, and existing credit lines.\n• Automated Limit Enhancement: Evaluated every 6 months for accounts demonstrating 100% on-time minimum payment track record\nand credit utilization maintained below 40%.\n• Temporary Limit Enhancements: Available for festive or medical emergencies through in-app approval for up to 30 days.",
+    "id": "C0039"
+  },
+  {
+    "document": "FinBase Credit Cards Comprehensive Handbook & Cardholder",
+    "file": "sample_3.pdf",
+    "section": "Section 3: Billing Cycle, Grace Period, and Minimum Amount Due (MAD) > 3.1 Interest-Free Grace Period",
+    "page": 2,
+    "text": "FinBase Credit Cards Comprehensive Handbook & Cardholder | Section 3: Billing Cycle, Grace Period, and Minimum Amount Due (MAD) > 3.1 Interest-Free Grace Period\n3.1 Interest-Free Grace Period\nCardholders enjoy an interest-free credit grace period ranging between 45 to 50 days, depending on transaction date.\nThe grace period is applicable ONLY if the Total Amount Due from the previous billing cycle was settled in full by the due date.",
+    "id": "C0040"
+  },
+  {
+    "document": "FinBase Credit Cards Comprehensive Handbook & Cardholder",
+    "file": "sample_3.pdf",
+    "section": "Section 3: Billing Cycle, Grace Period, and Minimum Amount Due (MAD) > 3.2 Minimum Amount Due (MAD) Calculation",
+    "page": 2,
+    "text": "FinBase Credit Cards Comprehensive Handbook & Cardholder | Section 3: Billing Cycle, Grace Period, and Minimum Amount Due (MAD) > 3.2 Minimum Amount Due (MAD) Calculation\n3.2 Minimum Amount Due (MAD) Calculation\n• MAD is calculated as 5% of the total outstanding balance, or ₹250 (whichever is higher), plus all applicable taxes, EMI installments, and\noverdue amounts from prior cycles.\n• Paying only the Minimum Amount Due keeps the account in good standing with credit bureaus but attracts finance charges on the\nremaining unpaid balance.",
+    "id": "C0041"
+  },
+  {
+    "document": "FinBase Credit Cards Comprehensive Handbook & Cardholder",
+    "file": "sample_3.pdf",
+    "section": "Section 3: Billing Cycle, Grace Period, and Minimum Amount Due (MAD) > 3.3 Finance Charges and Annual Percentage Rate (APR)",
+    "page": 2,
+    "text": "FinBase Credit Cards Comprehensive Handbook & Cardholder | Section 3: Billing Cycle, Grace Period, and Minimum Amount Due (MAD) > 3.3 Finance Charges and Annual Percentage Rate (APR)\n3.3 Finance Charges and Annual Percentage Rate (APR)\n• Unpaid statement balances attract interest at 3.49% per month (effective 41.88% per annum), calculated from transaction date until full\nrealization.\n• Cash advances from ATMs do not enjoy any grace period; interest accrues from the timestamp of cash withdrawal at 3.49% per month.",
+    "id": "C0042"
+  },
+  {
+    "document": "FinBase Credit Cards Comprehensive Handbook & Cardholder",
+    "file": "sample_3.pdf",
+    "section": "Section 4: Credit Card Processing Rules & Security Standards 4",
+    "page": 2,
+    "text": "FinBase Credit Cards Comprehensive Handbook & Cardholder | Section 4: Credit Card Processing Rules & Security Standards 4\nSection 4: Credit Card Processing Rules & Security Standards 4\nFinBase Credit Card Operations Standard FB-CCO-004 outlines tokenization, fraud scoring, and chargeback protocols.\nEvery transaction is analyzed in real-time by the neural risk engine for geographic anomalies, velocity bursts, and merchant category risks.\n• Rule 4.1: Contactless tap-to-pay transaction limits without PIN capped at ₹5,000 per transaction.\n• Rule 4.2: Mandatory dynamic CVV generation for online merchant tokenization.\n• Rule 4.3: Dynamic currency conversion (DCC) warnings and merchant markup transparency.\n• Rule 4.4: Fraud alert telemetry and automatic risk step-up authentication.\n• Rule 4.5: Merchant dispute filing workflows under Visa and RuPay chargeback rules.\n• Rule 4.6: Virtual add-on card issuance limits for family members.\n• Rule 4.7: EMI conversion interest rates starting from 14% p.a. for transactions above ₹2,500.\nRule ID Category Parameter Check Standard Limit Risk Action\nCC-SEC-401 Velocity Max transactions per hour 5 swipes SMS Verification Step-up\nCC-SEC-402 High Value Single transaction size > ₹1,00,000 App Biometric Push Prompt\nCC-SEC-403 Cross Border International online attempt Active toggle Auto-decline if disabled\nPIN block after 3 invalid\nCC-SEC-404 ATM Cash Daily cash withdrawal cap ₹25,000 attempts",
+    "id": "C0043"
+  },
+  {
+    "document": "FinBase Credit Cards Comprehensive Handbook & Cardholder",
+    "file": "sample_3.pdf",
+    "section": "Section 21: Master Schedule of Credit Card Fees and Penalties",
+    "page": 9,
+    "text": "FinBase Credit Cards Comprehensive Handbook & Cardholder | Section 21: Master Schedule of Credit Card Fees and Penalties\nSection 21: Master Schedule of Credit Card Fees and Penalties\nFee Item FinBase Neo FinBase Luxe FinBase Metal\nAnnual Membership Fee ₹0 (Lifetime Free) ₹999 + GST (Waived at ₹1.2L spend) ₹4,999 + GST (Waived at ₹5L spend)\nMonthly Finance Charge (APR) 3.49% per month (41.88% p.a.) 3.49% per month (41.88% p.a.) 3.49% per month (41.88% p.a.)\nForeign Currency Markup Fee 3.50% + GST 1.50% + GST 1.00% + GST\nCash Advance Transaction Fee 2.5% of amount (Min ₹300) 2.5% of amount (Min ₹300) 2.5% of amount (Min ₹300)\nLate Payment Fee (< ₹500 balance) ₹0 ₹0 ₹0\nLate Payment Fee (₹501 - ₹5,000) ₹400 + GST ₹400 + GST ₹400 + GST\nLate Payment Fee (₹5,001 - ₹10,000) ₹750 + GST ₹750 + GST ₹750 + GST\nLate Payment Fee (> ₹10,000) ₹1,000 + GST ₹1,000 + GST ₹1,000 + GST\nOver-limit Fee 2.5% of over-limit (Min ₹500) 2.5% of over-limit (Min ₹500) 2.5% of over-limit (Min ₹500)\nCard Replacement Fee ₹199 + GST ₹199 + GST ₹999 + GST (Metal card replacement)",
+    "id": "C0044"
+  },
+  {
+    "document": "FinBase Credit Cards Comprehensive Handbook & Cardholder",
+    "file": "sample_3.pdf",
+    "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100) > Q001",
+    "page": 9,
+    "text": "FinBase Credit Cards Comprehensive Handbook & Cardholder | Section 23: Cardholder FAQ Directory (Items 1 - 100) > Q001\nQ: What is the foreign currency markup on the FinBase Luxe card?\nA: Under Section 1.2, the foreign currency markup fee on the FinBase Luxe Credit Card is 1.50% on all international transactions.",
+    "id": "C0045"
+  },
+  {
+    "document": "FinBase Credit Cards Comprehensive Handbook & Cardholder",
+    "file": "sample_3.pdf",
+    "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100) > Q002",
+    "page": 10,
+    "text": "FinBase Credit Cards Comprehensive Handbook & Cardholder | Section 23: Cardholder FAQ Directory (Items 1 - 100) > Q002\nQ: What is the annual fee for the FinBase Luxe card and how can I get it waived?\nA: The annual fee is ₹999 + 18% GST. As per Section 1.2, it is 100% waived if your total annual spends exceed ₹1,20,000 in the previous calendar year.",
+    "id": "C0046"
+  },
+  {
+    "document": "FinBase Credit Cards Comprehensive Handbook & Cardholder",
+    "file": "sample_3.pdf",
+    "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100) > Q003",
+    "page": 10,
+    "text": "FinBase Credit Cards Comprehensive Handbook & Cardholder | Section 23: Cardholder FAQ Directory (Items 1 - 100) > Q003\nQ: Does the FinBase Neo card have any annual or joining fees?\nA: No. Under Section 1.1, the FinBase Neo Credit Card is 100% Lifetime Free with zero joining and zero renewal fees.",
+    "id": "C0047"
+  },
+  {
+    "document": "FinBase Credit Cards Comprehensive Handbook & Cardholder",
+    "file": "sample_3.pdf",
+    "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100) > Q004",
+    "page": 10,
+    "text": "FinBase Credit Cards Comprehensive Handbook & Cardholder | Section 23: Cardholder FAQ Directory (Items 1 - 100) > Q004\nQ: How many complimentary airport lounge visits come with the FinBase Luxe card?\nA: Under Section 1.2, the Luxe card provides 4 complimentary domestic airport lounge visits per calendar year, capped at 1 visit per calendar quarter.",
+    "id": "C0048"
+  },
+  {
+    "document": "FinBase Credit Cards Comprehensive Handbook & Cardholder",
+    "file": "sample_3.pdf",
+    "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100) > Q005",
+    "page": 10,
+    "text": "FinBase Credit Cards Comprehensive Handbook & Cardholder | Section 23: Cardholder FAQ Directory (Items 1 - 100) > Q005\nQ: What is the interest rate charged on unpaid credit card bills?\nA: Under Section 3.3, finance charges are levied at 3.49% per month (effective 41.88% per annum) on the unpaid balance.",
+    "id": "C0049"
+  },
+  {
+    "document": "FinBase Credit Cards Comprehensive Handbook & Cardholder",
+    "file": "sample_3.pdf",
+    "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100) > Q006",
+    "page": 10,
+    "text": "FinBase Credit Cards Comprehensive Handbook & Cardholder | Section 23: Cardholder FAQ Directory (Items 1 - 100) > Q006\nQ: What is the foreign currency markup fee on the FinBase Metal card?\nA: Under Section 1.3, the FinBase Metal card features an industry-leading foreign currency markup of only 1.00%.",
+    "id": "C0050"
+  },
+  {
+    "document": "FinBase Credit Cards Comprehensive Handbook & Cardholder",
+    "file": "sample_3.pdf",
+    "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100) > Q007",
+    "page": 10,
+    "text": "FinBase Credit Cards Comprehensive Handbook & Cardholder | Section 23: Cardholder FAQ Directory (Items 1 - 100) > Q007\nQ: Can I freeze my credit card temporarily if I lose it?\nA: Yes, cardholders can instantly freeze or unfreeze their card at any time via FinBase App -> Cards -> Controls.",
+    "id": "C0051"
+  },
+  {
+    "document": "FinBase Credit Cards Comprehensive Handbook & Cardholder",
+    "file": "sample_3.pdf",
+    "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100) > Q008",
+    "page": 11,
+    "text": "FinBase Credit Cards Comprehensive Handbook & Cardholder | Section 23: Cardholder FAQ Directory (Items 1 - 100) > Q008\nQ: How is the Minimum Amount Due (MAD) calculated?\nA: Under Section 3.2, MAD is 5% of total outstanding balance or ₹250 (whichever is greater), plus all taxes, EMI installments, and past overdue amounts.",
+    "id": "C0052"
+  },
+  {
+    "document": "FinBase Credit Cards Comprehensive Handbook & Cardholder",
+    "file": "sample_3.pdf",
+    "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100) > Q009",
+    "page": 11,
+    "text": "FinBase Credit Cards Comprehensive Handbook & Cardholder | Section 23: Cardholder FAQ Directory (Items 1 - 100) > Q009\nQ: What is the cash withdrawal fee from ATMs using a FinBase credit card?\nA: Under Section 21, ATM cash advance incurs a transaction fee of 2.5% of the withdrawn amount (minimum ₹300), plus immediate interest at 3.49% per month.",
+    "id": "C0053"
+  },
+  {
+    "document": "FinBase Credit Cards Comprehensive Handbook & Cardholder",
+    "file": "sample_3.pdf",
+    "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100) > Q010",
+    "page": 11,
+    "text": "FinBase Credit Cards Comprehensive Handbook & Cardholder | Section 23: Cardholder FAQ Directory (Items 1 - 100) > Q010\nQ: When is credit limit enhancement reviewed?\nA: Under Section 2, credit limit enhancement eligibility is reviewed automatically every 6 months based on payment history and low utilization.",
+    "id": "C0054"
+  },
+  {
+    "document": "FinBase Digital Savings Accounts & Banking Operations Manual",
+    "file": "sample_4.pdf",
+    "section": "Cover",
+    "page": 1,
+    "text": "FinBase Digital Savings Accounts & Banking Operations Manual | Cover\nFinBase Digital Savings Accounts & Banking Operations Manual\nDocument Code: FB-POL-SAV-2026-V3\nEffective Date: October 1, 2026\nIssuing Authority: FinBase Retail Banking & Compliance Committee\nClassification: Official Customer Policy & Operating Manual",
+    "id": "C0055"
+  },
+  {
+    "document": "FinBase Digital Savings Accounts & Banking Operations Manual",
+    "file": "sample_4.pdf",
+    "section": "Section 1: Account Features and Minimum Balance Terms",
+    "page": 1,
+    "text": "FinBase Digital Savings Accounts & Banking Operations Manual | Section 1: Account Features and Minimum Balance Terms\nSection 1: Account Features and Minimum Balance Terms\n• Zero Minimum Balance: The FinBase Digital Savings Account operates on a 100% zero-balance structure. There is no Minimum\nAverage Balance (MAB) requirement.\n• Zero Penalty: Customers face zero penalty fees or account maintenance charges for maintaining a low or zero balance.\n• Account Opening: Paperless digital onboarding via Aadhaar OTP and Video KYC in under 5 minutes.\n• Virtual Debit Card: Instant free virtual RuPay/Visa Platinum debit card issued upon account creation.",
+    "id": "C0056"
+  },
+  {
+    "document": "FinBase Digital Savings Accounts & Banking Operations Manual",
+    "file": "sample_4.pdf",
+    "section": "Section 2: Tiered Savings Account Interest Rate Slabs",
+    "page": 1,
+    "text": "FinBase Digital Savings Accounts & Banking Operations Manual | Section 2: Tiered Savings Account Interest Rate Slabs\nSection 2: Tiered Savings Account Interest Rate Slabs\nFinBase calculates interest on daily end-of-day balances, credited quarterly to the account on March 31, June 30, September 30, and\nDecember 31:\nDaily Balance Slab Annual Interest Rate (p.a.) Calculation Basis\nUp to ₹1,00,000 3.50% p.a. Daily ledger closing balance\nAbove ₹1,00,000 and up to ₹10,00,000 6.00% p.a. Incremental balance above ₹1L\nAbove ₹10,00,000 7.00% p.a. Incremental balance above ₹10L\nInterest is compounded on a quarterly basis and deposited directly into the savings account.",
+    "id": "C0057"
+  },
+  {
+    "document": "FinBase Digital Savings Accounts & Banking Operations Manual",
+    "file": "sample_4.pdf",
+    "section": "Section 3: Electronic Fund Transfer Limits & Charges",
+    "page": 2,
+    "text": "FinBase Digital Savings Accounts & Banking Operations Manual | Section 3: Electronic Fund Transfer Limits & Charges\nSection 3: Electronic Fund Transfer Limits & Charges\n• UPI Transfers: 100% Free. Daily cumulative limit of ₹1,00,000 with a maximum of 20 outbound transactions per rolling 24-hour window.\n• IMPS (Immediate Payment Service): Free for all active account holders, up to ₹5,00,000 per calendar day.\n• NEFT & RTGS Transfers: Completely free with zero transaction fees and no upper limit for Full-KYC accounts.\n• ATM Cash Withdrawals:\n• FinBase Partner ATMs: 5 free cash withdrawals per calendar month.\n• Non-Partner ATMs: 3 free withdrawals per month in metro cities (5 in non-metro locations).\n• Subsequent ATM cash withdrawals beyond the free allowance incur a fee of ₹21 + 18% GST per transaction.",
+    "id": "C0058"
+  },
+  {
+    "document": "FinBase Digital Savings Accounts & Banking Operations Manual",
+    "file": "sample_4.pdf",
+    "section": "Section 4: Savings Account Telemetry & Operational Standards 4",
+    "page": 2,
+    "text": "FinBase Digital Savings Accounts & Banking Operations Manual | Section 4: Savings Account Telemetry & Operational Standards 4\nSection 4: Savings Account Telemetry & Operational Standards 4\nStandard FB-SAV-OPS-004 governs account maintenance, nominee registration, and interest withholding compliance.\nEvery savings account is integrated with automated sweep-in facilities, biometric security bindings, and daily interest ledger calculations.\n• Rule 4.1: Auto-sweep facility threshold customization and liquid fund linkage.\n• Rule 4.2: Nomination updates and succession claim documentation protocols.\n• Rule 4.3: Foreign inward remittance reporting under FEMA regulations.\n• Rule 4.4: Direct Benefit Transfer (DBT) and Aadhaar seeding procedures.\n• Rule 4.5: Branchless doorstep banking requests for senior citizens and differently-abled customers.\n• Rule 4.6: Joint account holder mandate requirements and survivorship clauses.\n• Rule 4.7: Periodic e-statement generation and cryptographic hash validation.\nStandard Code Service Type Daily Limit Monthly Cap Fee Beyond Limit\nSAV-OPS-401 POS E-commerce ₹2,00,000 No Cap Free\nSAV-OPS-402 International POS ₹1,00,000 ₹5,00,000 1.5% Forex Fee\nSAV-OPS-403 Contactless Tap ₹5,00,0 ₹25,000 Free\nSAV-OPS-404 Cash Deposit Partner ₹50,000 ₹2,00,000 ₹50 per transaction",
+    "id": "C0059"
+  },
+  {
+    "document": "FinBase Digital Savings Accounts & Banking Operations Manual",
+    "file": "sample_4.pdf",
+    "section": "Section 21: Master Schedule of Savings Account Charges",
+    "page": 8,
+    "text": "FinBase Digital Savings Accounts & Banking Operations Manual | Section 21: Master Schedule of Savings Account Charges\nSection 21: Master Schedule of Savings Account Charges\nBanking Service Standard Charge Notes\nMinimum Average Balance (MAB) Non-maintenance ₹0 (Zero) No penalty forever\nVirtual Platinum Debit Card ₹0 (Free) Generated instantly in-app\nPhysical Debit Card Issuance ₹199 + GST One-time courier & personalization\nPhysical Debit Card Annual Fee ₹199 + GST Billed on card anniversary\nFree ATM Withdrawals (Partner) 5 per month Free of cost\nSubsequent ATM Withdrawals ₹21 + GST Per successful financial transaction\nATM Balance Inquiry beyond free quota ₹10 + GST Non-financial transaction\nUPI & IMPS Outward Transfers ₹0 (Free) No platform fee\nNEFT & RTGS Transfers ₹0 (Free) Digital channels\nAccount Closure Fee (within 14 days) ₹0 (Free) Cooling-off period\nAccount Closure Fee (15 days to 12 months) ₹0 (Free) Zero closure charges",
+    "id": "C0060"
+  },
+  {
+    "document": "FinBase Digital Savings Accounts & Banking Operations Manual",
+    "file": "sample_4.pdf",
+    "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100) > Q001",
+    "page": 9,
+    "text": "FinBase Digital Savings Accounts & Banking Operations Manual | Section 23: Digital Savings Account FAQ Directory (Items 1 - 100) > Q001\nQ: What is the minimum balance required for a FinBase Digital Savings Account?\nA: Under Section 1, the account is a zero-balance account with no Minimum Average Balance (MAB) requirement and zero penalty for maintaining a zero balance.",
+    "id": "C0061"
+  },
+  {
+    "document": "FinBase Digital Savings Accounts & Banking Operations Manual",
+    "file": "sample_4.pdf",
+    "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100) > Q002",
+    "page": 9,
+    "text": "FinBase Digital Savings Accounts & Banking Operations Manual | Section 23: Digital Savings Account FAQ Directory (Items 1 - 100) > Q002\nQ: What interest rate do I get if my account balance is ₹5,00,000?\nA: Under Section 2, the first ₹1,00,000 earns 3.50% p.a., while the incremental ₹4,00,000 earns 6.00% p.a. Interest is calculated on daily closing balance.",
+    "id": "C0062"
+  },
+  {
+    "document": "FinBase Digital Savings Accounts & Banking Operations Manual",
+    "file": "sample_4.pdf",
+    "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100) > Q003",
+    "page": 9,
+    "text": "FinBase Digital Savings Accounts & Banking Operations Manual | Section 23: Digital Savings Account FAQ Directory (Items 1 - 100) > Q003\nQ: What is the maximum interest rate offered on savings accounts?\nA: Under Section 2, balances exceeding ₹10,00,000 earn 7.00% p.a. on the incremental balance above ₹10 Lakhs.",
+    "id": "C0063"
+  },
+  {
+    "document": "FinBase Digital Savings Accounts & Banking Operations Manual",
+    "file": "sample_4.pdf",
+    "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100) > Q004",
+    "page": 9,
+    "text": "FinBase Digital Savings Accounts & Banking Operations Manual | Section 23: Digital Savings Account FAQ Directory (Items 1 - 100) > Q004\nQ: How many free ATM withdrawals are available each month?\nA: Under Section 3, customers receive 5 free cash withdrawals per month at partner ATMs (3 free per month at other metro ATMs). Subsequent withdrawals cost ₹21 + GST.",
+    "id": "C0064"
+  },
+  {
+    "document": "FinBase Digital Savings Accounts & Banking Operations Manual",
+    "file": "sample_4.pdf",
+    "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100) > Q005",
+    "page": 9,
+    "text": "FinBase Digital Savings Accounts & Banking Operations Manual | Section 23: Digital Savings Account FAQ Directory (Items 1 - 100) > Q005\nQ: Are IMPS or NEFT fund transfers chargeable?\nA: No. Under Section 3, all digital IMPS, NEFT, and RTGS outward transfers are 100% free with zero transaction fees.",
+    "id": "C0065"
+  },
+  {
+    "document": "FinBase Digital Savings Accounts & Banking Operations Manual",
+    "file": "sample_4.pdf",
+    "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100) > Q006",
+    "page": 10,
+    "text": "FinBase Digital Savings Accounts & Banking Operations Manual | Section 23: Digital Savings Account FAQ Directory (Items 1 - 100) > Q006\nQ: What is the daily transaction limit for UPI payments?\nA: Under Section 3, the standard daily UPI transaction limit is ₹1,00,000 or a maximum of 20 outbound transactions per rolling 24-hour window.",
+    "id": "C0066"
+  },
+  {
+    "document": "FinBase Digital Savings Accounts & Banking Operations Manual",
+    "file": "sample_4.pdf",
+    "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100) > Q007",
+    "page": 10,
+    "text": "FinBase Digital Savings Accounts & Banking Operations Manual | Section 23: Digital Savings Account FAQ Directory (Items 1 - 100) > Q007\nQ: When is savings account interest credited?\nA: Under Section 2, interest is credited quarterly into the account on March 31, June 30, September 30, and December 31.",
+    "id": "C0067"
+  },
+  {
+    "document": "FinBase Digital Savings Accounts & Banking Operations Manual",
+    "file": "sample_4.pdf",
+    "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100) > Q008",
+    "page": 10,
+    "text": "FinBase Digital Savings Accounts & Banking Operations Manual | Section 23: Digital Savings Account FAQ Directory (Items 1 - 100) > Q008\nQ: What is the cost of the virtual debit card?\nA: The virtual debit card is 100% free and generated instantly in the FinBase app upon account creation.",
+    "id": "C0068"
+  },
+  {
+    "document": "FinBase Digital Savings Accounts & Banking Operations Manual",
+    "file": "sample_4.pdf",
+    "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100) > Q009",
+    "page": 10,
+    "text": "FinBase Digital Savings Accounts & Banking Operations Manual | Section 23: Digital Savings Account FAQ Directory (Items 1 - 100) > Q009\nQ: Can I request a physical debit card?\nA: Yes, a physical debit card can be ordered via the app for a one-time issuance fee of ₹199 + GST.",
+    "id": "C0069"
+  },
+  {
+    "document": "FinBase Digital Savings Accounts & Banking Operations Manual",
+    "file": "sample_4.pdf",
+    "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100) > Q010",
+    "page": 10,
+    "text": "FinBase Digital Savings Accounts & Banking Operations Manual | Section 23: Digital Savings Account FAQ Directory (Items 1 - 100) > Q010\nQ: Is there any fee for closing my savings account?\nA: No, FinBase does not levy any account closure fee at any time.",
+    "id": "C0070"
+  },
+  {
+    "document": "FinBase Personal Loans Master Policy & Operational Manual",
+    "file": "sample_5.pdf",
+    "section": "Cover",
+    "page": 1,
+    "text": "FinBase Personal Loans Master Policy & Operational Manual | Cover\nFinBase Personal Loans Master Policy & Operational Manual\nDocument Code: FB-POL-PL-2026-V4\nEffective Date: October 1, 2026\nIssuing Authority: FinBase Credit & Underwriting Risk Committee\nClassification: Official Customer Policy & Knowledge Base",
+    "id": "C0071"
+  },
+  {
+    "document": "FinBase Personal Loans Master Policy & Operational Manual",
+    "file": "sample_5.pdf",
+    "section": "Section 1: Executive Summary & Objective",
+    "page": 1,
+    "text": "FinBase Personal Loans Master Policy & Operational Manual | Section 1: Executive Summary & Objective\nSection 1: Executive Summary & Objective\nFinBase Technologies Private Limited ('FinBase') operates a regulated digital lending platform in partnership with licensed Reserve Bank of\nIndia (RBI) Non-Banking Financial Companies (NBFCs) and Scheduled Commercial Banks.\nThe objective of this Personal Loans Master Policy is to provide transparent, standardized, and legally binding guidelines regarding\nunderwriting criteria, loan tenure, interest pricing mechanisms, loan servicing, default penalties, and loan closure workflows.\nThis document serves as the single source of truth for both customer-facing interactions and internal underwriting operations.",
+    "id": "C0072"
+  },
+  {
+    "document": "FinBase Personal Loans Master Policy & Operational Manual",
+    "file": "sample_5.pdf",
+    "section": "Section 2: Borrower Eligibility Criteria > 2.1 Age and Nationality",
+    "page": 1,
+    "text": "FinBase Personal Loans Master Policy & Operational Manual | Section 2: Borrower Eligibility Criteria > 2.1 Age and Nationality\n2.1 Age and Nationality\nApplicants must be Indian citizens residing within Indian territorial boundaries at the time of application.\n• Minimum Age: 21 years completed at the date of loan application submission.\n• Maximum Age: 58 years at loan application (or 60 years at the scheduled loan maturity date, whichever is earlier).",
+    "id": "C0073"
+  },
+  {
+    "document": "FinBase Personal Loans Master Policy & Operational Manual",
+    "file": "sample_5.pdf",
+    "section": "Section 2: Borrower Eligibility Criteria > 2.2 Employment and Monthly Income Thresholds",
+    "page": 2,
+    "text": "FinBase Personal Loans Master Policy & Operational Manual | Section 2: Borrower Eligibility Criteria > 2.2 Employment and Monthly Income Thresholds\n2.2 Employment and Monthly Income Thresholds\n• Salaried Individuals:\n• Minimum net monthly in-hand salary of ₹25,000 credited directly via bank transfer (IMPS/NEFT/RTGS). Cash or bearer cheque salary\ndisbursements are strictly inadmissible.\n• Minimum continuous employment of 6 months with the current employer, and minimum 12 months total verifiable work experience.\n• Self-Employed Professionals & Sole Proprietors:\n• Minimum net monthly business income of ₹35,000, verified via the last 2 consecutive financial years of Income Tax Returns (ITR) with\nComputation of Income and audited balance sheets.\n• Business vintage of at least 24 continuous months in the same line of business at the registered operating address.",
+    "id": "C0074"
+  },
+  {
+    "document": "FinBase Personal Loans Master Policy & Operational Manual",
+    "file": "sample_5.pdf",
+    "section": "Section 2: Borrower Eligibility Criteria > 2.3 Bureau Credit Score and Repayment History",
+    "page": 2,
+    "text": "FinBase Personal Loans Master Policy & Operational Manual | Section 2: Borrower Eligibility Criteria > 2.3 Bureau Credit Score and Repayment History\n2.3 Bureau Credit Score and Repayment History\n• Minimum Score Requirement: A bureau score (TransUnion CIBIL or Experian) of not less than 720 is mandatory.\n• Delinquency Constraints:\n• Zero Days Past Due (DPD) occurrences across all active credit facilities over the trailing 12 months.\n• No write-offs, settlements, or restructured loan flags on record within the last 36 months.\n• Total existing Fixed Obligation to Income Ratio (FOIR) must not exceed 55% including the proposed FinBase EMI.",
+    "id": "C0075"
+  },
+  {
+    "document": "FinBase Personal Loans Master Policy & Operational Manual",
+    "file": "sample_5.pdf",
+    "section": "Section 3: Loan Quantums, Slabs, and Tenure Options",
+    "page": 2,
+    "text": "FinBase Personal Loans Master Policy & Operational Manual | Section 3: Loan Quantums, Slabs, and Tenure Options\nSection 3: Loan Quantums, Slabs, and Tenure Options\nFinBase offers personal loan facilities structured into standardized quantum bands based on verified income and risk scoring:\nLoan Slab Code Minimum Amount Maximum Amount Permitted Tenures (Months) Target Segment\nPL-MICRO ₹50,000 ₹1,50,000 12, 18, 24 First-time Borrowers\nPL-CORE ₹1,50,001 ₹5,00,000 12, 24, 36, 48 Mid-income Salaried\nPL-PRIME ₹5,00,001 ₹10,00,000 24, 36, 48, 60 High-income Salaried\nExecutive Tier (Income >\nPL-EXECUTIVE ₹10,00,001 ₹15,00,000 36, 48, 60 ₹1.5L/mo)",
+    "id": "C0076"
+  },
+  {
+    "document": "FinBase Personal Loans Master Policy & Operational Manual",
+    "file": "sample_5.pdf",
+    "section": "Section 4: Interest Rate Mechanics & Processing Fees > 4.1 Annual Percentage Rate (APR)",
+    "page": 2,
+    "text": "FinBase Personal Loans Master Policy & Operational Manual | Section 4: Interest Rate Mechanics & Processing Fees > 4.1 Annual Percentage Rate (APR)\n4.1 Annual Percentage Rate (APR)\nPersonal loan interest rates are fixed throughout the contracted tenure, calculated on a monthly reducing balance method.\n• Base APR Tier 1 (CIBIL 780+): 10.49% to 11.99% per annum.\n• Base APR Tier 2 (CIBIL 750 to 779): 12.00% to 13.99% per annum.\n• Base APR Tier 3 (CIBIL 720 to 749): 14.00% to 16.99% per annum.",
+    "id": "C0077"
+  },
+  {
+    "document": "FinBase Personal Loans Master Policy & Operational Manual",
+    "file": "sample_5.pdf",
+    "section": "Section 4: Interest Rate Mechanics & Processing Fees > 4.2 Upfront Processing Charges",
+    "page": 2,
+    "text": "FinBase Personal Loans Master Policy & Operational Manual | Section 4: Interest Rate Mechanics & Processing Fees > 4.2 Upfront Processing Charges\n4.2 Upfront Processing Charges\n• Standard processing fee is 1.5% of the gross sanctioned loan amount, subject to a minimum of ₹1,000 and a maximum of ₹15,000.\n• Goods and Services Tax (GST) at 18% is applicable over and above the processing fee and is deducted upfront from the disbursed\nproceeds.\n• Disbursal stamp duty and e-mandate registration fees (₹150 to ₹400 depending on state of execution) are borne by the borrower.",
+    "id": "C0078"
+  },
+  {
+    "document": "FinBase Personal Loans Master Policy & Operational Manual",
+    "file": "sample_5.pdf",
+    "section": "Section 5: Repayment, EMI Mandate, and Default Penalties > 5.1 Automated Clearing Mandate",
+    "page": 2,
+    "text": "FinBase Personal Loans Master Policy & Operational Manual | Section 5: Repayment, EMI Mandate, and Default Penalties > 5.1 Automated Clearing Mandate\n5.1 Automated Clearing Mandate\n• All repayments must be executed via automated electronic mandates: NACH, e-NACH, or UPI AutoPay.\n• EMIs are debited on the 5th calendar day of each month. If the 5th is a bank holiday, debit is initiated on the preceding working day.",
+    "id": "C0079"
+  },
+  {
+    "document": "FinBase Personal Loans Master Policy & Operational Manual",
+    "file": "sample_5.pdf",
+    "section": "Section 5: Repayment, EMI Mandate, and Default Penalties > 5.2 Bounce and Overdue Penalties",
+    "page": 3,
+    "text": "FinBase Personal Loans Master Policy & Operational Manual | Section 5: Repayment, EMI Mandate, and Default Penalties > 5.2 Bounce and Overdue Penalties\n5.2 Bounce and Overdue Penalties\n• Cheque/Mandate Bounce Charge: ₹500 + 18% GST per bounce occurrence.\n• Penal Interest: Overdue EMIs attract penal interest at 2.0% per month (24% per annum) calculated on the overdue amount from due\ndate to actual realization date.",
+    "id": "C0080"
+  },
+  {
+    "document": "FinBase Personal Loans Master Policy & Operational Manual",
+    "file": "sample_5.pdf",
+    "section": "Section 6.1: Part-Prepayment Terms",
+    "page": 3,
+    "text": "FinBase Personal Loans Master Policy & Operational Manual | Section 6.1: Part-Prepayment Terms\nSection 6.1: Part-Prepayment Terms\n• Part-prepayment is permitted only after completing a minimum of 6 consecutive monthly EMI cycles from the disbursal date.\n• Borrowers may part-prepay up to 25% of the current outstanding principal balance once per financial year without attracting any penalty.\n• If part-prepayment exceeds 25% of the outstanding principal in a single financial year, an administrative charge of 1.0% + GST is levied\non the amount exceeding the 25% threshold.",
+    "id": "C0081"
+  },
+  {
+    "document": "FinBase Personal Loans Master Policy & Operational Manual",
+    "file": "sample_5.pdf",
+    "section": "Section 6.2: Foreclosure Charges & Rules",
+    "page": 3,
+    "text": "FinBase Personal Loans Master Policy & Operational Manual | Section 6.2: Foreclosure Charges & Rules\nSection 6.2: Foreclosure Charges & Rules\n• The applicable foreclosure charge is 3% of the outstanding principal if the loan is closed prior to completing 24 months of the\nrepayment tenure.\n• If the loan is foreclosed after completing 24 months, the foreclosure charge is reduced to 1.5% of the outstanding principal.\n• Full foreclosure is strictly not permitted within the initial 6 months from loan disbursal under any circumstances.\n• Foreclosure requests can be initiated directly via the FinBase App under 'Loans -> Service Requests -> Foreclose Loan'.",
+    "id": "C0082"
+  },
+  {
+    "document": "FinBase Personal Loans Master Policy & Operational Manual",
+    "file": "sample_5.pdf",
+    "section": "Section 6.3: No-Objection Certificate (NOC) and Lien Discharge",
+    "page": 3,
+    "text": "FinBase Personal Loans Master Policy & Operational Manual | Section 6.3: No-Objection Certificate (NOC) and Lien Discharge\nSection 6.3: No-Objection Certificate (NOC) and Lien Discharge\n• Upon settlement of all principal, accrued interest, and foreclosure fees, an authenticated digital No-Objection Certificate (NOC) is\ngenerated within 3 business days.\n• FinBase updates credit reporting bureaus (CIBIL, Experian, Equifax, CRIF High Mark) within 15 calendar days from the date of final loan\nclosure.",
+    "id": "C0083"
+  },
+  {
+    "document": "FinBase Personal Loans Master Policy & Operational Manual",
+    "file": "sample_5.pdf",
+    "section": "Section 7: Operational Procedures, Underwriting Rules & Standards 7",
+    "page": 3,
+    "text": "FinBase Personal Loans Master Policy & Operational Manual | Section 7: Operational Procedures, Underwriting Rules & Standards 7\nSection 7: Operational Procedures, Underwriting Rules & Standards 7\nThis section details operational compliance standard FB-OPS-007 for personal loan processing and risk monitoring.\nThe underwriting engine evaluates bank statement telemetry using 90-day cash flow patterns, recurring salary tags, and payroll direct\ndeposits.\n• Clause 7.1: Risk tiering and automated fraud score verification.\n• Clause 7.2: Mandatory debt consolidation disclosures and salary proof verifications.\n• Clause 7.3: Address verification protocols via geolocation and Digilocker electricity bill confirmation.\n• Clause 7.4: Maximum permissible debt ratio calculations and exceptions.\n• Clause 7.5: Customer notification workflows via SMS, email, and authenticated in-app push messages.\n• Clause 7.6: Secondary documentation review guidelines for high-value exposures exceeding ₹10,00,000.\n• Clause 7.7: Employer categorization matrix and list of non-serviceable pin codes.\nMetric Code Parameter Name Tolerance Level Escalation Trigger Remediation Time\nMET-PL-701 DTI Threshold Under 50% Exceeds 55% 24 Hours\nMET-PL-702 Salary Variance Under 5% Exceeds 10% 12 Hours\nMET-PL-703 Bureau Hard Inquiries Under 3 in 30d Exceeds 4 in 30d Instant Rejection\nMET-PL-704 NACH Registration TAT Under 48 Hours Over 72 Hours Re-initiate Mandate",
+    "id": "C0084"
+  },
+  {
+    "document": "FinBase Personal Loans Master Policy & Operational Manual",
+    "file": "sample_5.pdf",
+    "section": "Section 21: Master Schedule of Personal Loan Fees and Charges",
+    "page": 9,
+    "text": "FinBase Personal Loans Master Policy & Operational Manual | Section 21: Master Schedule of Personal Loan Fees and Charges\nSection 21: Master Schedule of Personal Loan Fees and Charges\nFee Category Standard Charge Tax Applicability Waiver Condition\n1.5% of loan amount (Min ₹1,000,\nApplication Processing Fee Max ₹15,000) 18% GST Extra Non-refundable\nMandate Registration / E-sign ₹150 - ₹350 (State Stamp Duty) Included None\nMandate / Cheque Bounce Fee ₹500 per bounce 18% GST Extra Incurred on payment failure\nPenal Overdue Interest 2.0% per month on overdue EMI Exempt Accrues until paid\n0% (up to 25% of principal / year after\nPart-Prepayment Charge 6 EMIs) Nil Prepayment > 25% incurs 1%\nForeclosure Charge (< 24 Months) 3.0% of outstanding principal 18% GST Extra Strictly non-waivable\nForeclosure Charge (>= 24 Months) 1.5% of outstanding principal 18% GST Extra Standard rate\nPhysical NOC Issuance Copy ₹250 (Digital NOC is 100% Free) 18% GST Extra Requested physical courier\nDuplicate Repayment Schedule ₹100 in branch (Free in App) 18% GST Extra App download is free\n₹1,00,0 + Interest accrued during\nLoan Cancellation / Reversal Fee cooling days 18% GST Extra Within 3-day cooling period",
+    "id": "C0085"
+  },
+  {
+    "document": "FinBase Personal Loans Master Policy & Operational Manual",
+    "file": "sample_5.pdf",
+    "section": "Section 22: Dispute Arbitration and Customer Grievance Redressal",
+    "page": 9,
+    "text": "FinBase Personal Loans Master Policy & Operational Manual | Section 22: Dispute Arbitration and Customer Grievance Redressal\nSection 22: Dispute Arbitration and Customer Grievance Redressal\nFinBase enforces a strict 3-tier customer grievance escalation mechanism:\n• Level 1 (Support Executive): In-app chat ticket or email to `support@finbase.com`. Resolution TAT: 48 hours.\n• Level 2 (Grievance Officer): If unsatisfied with Level 1, escalate to `grievance.loans@finbase.com`. Resolution TAT: 5 working days.\n• Level 3 (Principal Nodal Officer & RBI Ombudsman): Unresolved disputes beyond 30 days can be appealed directly to the RBI CMS\nportal (`cms.rbi.org.in`).",
+    "id": "C0086"
+  },
+  {
+    "document": "FinBase Personal Loans Master Policy & Operational Manual",
+    "file": "sample_5.pdf",
+    "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) > Q001",
+    "page": 9,
+    "text": "FinBase Personal Loans Master Policy & Operational Manual | Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) > Q001\nQ: What is the foreclosure charge if I close my personal loan in 18 months?\nA: According to FinBase Personal Loan Policy Section 4.2, because the loan is closed prior to completing 24 months, the applicable foreclosure charge is 3% of the outstanding principal balance plus 18% GST.",
+    "id": "C0087"
+  },
+  {
+    "document": "FinBase Personal Loans Master Policy & Operational Manual",
+    "file": "sample_5.pdf",
+    "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) > Q002",
+    "page": 9,
+    "text": "FinBase Personal Loans Master Policy & Operational Manual | Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) > Q002\nQ: What is the foreclosure charge if I close my personal loan after 26 months?\nA: As per Section 4.2, if the personal loan is foreclosed after completing 24 months, the applicable charge is reduced to 1.5% of the outstanding principal plus 18% GST.",
+    "id": "C0088"
+  },
+  {
+    "document": "FinBase Personal Loans Master Policy & Operational Manual",
+    "file": "sample_5.pdf",
+    "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) > Q003",
+    "page": 10,
+    "text": "FinBase Personal Loans Master Policy & Operational Manual | Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) > Q003\nQ: Can I close my personal loan within 3 months of getting it?\nA: No. Under Section 4.2 of the FinBase Personal Loan Policy, full foreclosure is strictly not permitted within the initial 6 months from the date of loan disbursal.",
+    "id": "C0089"
+  },
+  {
+    "document": "FinBase Personal Loans Master Policy & Operational Manual",
+    "file": "sample_5.pdf",
+    "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) > Q004",
+    "page": 10,
+    "text": "FinBase Personal Loans Master Policy & Operational Manual | Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) > Q004\nQ: How much part-prepayment can I make without paying any fee?\nA: Under Section 4.1, you can part-prepay up to 25% of the outstanding principal balance once per financial year with zero penalty, provided you have paid at least 6 consecutive EMIs.",
+    "id": "C0090"
+  },
+  {
+    "document": "FinBase Personal Loans Master Policy & Operational Manual",
+    "file": "sample_5.pdf",
+    "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) > Q005",
+    "page": 10,
+    "text": "FinBase Personal Loans Master Policy & Operational Manual | Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) > Q005\nQ: What happens if my monthly EMI bounces due to insufficient funds?\nA: Under Section 5.2, an EMI bounce attracts a bounce charge of ₹500 + GST, along with penal interest of 2% per month on the overdue EMI amount until paid.",
+    "id": "C0091"
+  },
+  {
+    "document": "FinBase Personal Loans Master Policy & Operational Manual",
+    "file": "sample_5.pdf",
+    "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) > Q006",
+    "page": 10,
+    "text": "FinBase Personal Loans Master Policy & Operational Manual | Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) > Q006\nQ: What is the minimum monthly income to qualify for a salaried personal loan?\nA: Salaried applicants must have a minimum net monthly in-hand salary of ₹25,000 credited directly to their bank account, as outlined in Section 2.2.",
+    "id": "C0092"
+  },
+  {
+    "document": "FinBase Personal Loans Master Policy & Operational Manual",
+    "file": "sample_5.pdf",
+    "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) > Q007",
+    "page": 10,
+    "text": "FinBase Personal Loans Master Policy & Operational Manual | Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) > Q007\nQ: What is the minimum credit score required by FinBase for personal loans?\nA: A minimum bureau credit score (CIBIL or Experian) of 720 is required under Section 2.3.",
+    "id": "C0093"
+  },
+  {
+    "document": "FinBase Personal Loans Master Policy & Operational Manual",
+    "file": "sample_5.pdf",
+    "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) > Q008",
+    "page": 10,
+    "text": "FinBase Personal Loans Master Policy & Operational Manual | Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) > Q008\nQ: What is the maximum personal loan amount available at FinBase?\nA: The maximum loan amount is ₹15,00,000 (15 Lakhs) under Section 3, subject to credit underwriting and income verification.",
+    "id": "C0094"
+  },
+  {
+    "document": "FinBase Personal Loans Master Policy & Operational Manual",
+    "file": "sample_5.pdf",
+    "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) > Q009",
+    "page": 11,
+    "text": "FinBase Personal Loans Master Policy & Operational Manual | Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) > Q009\nQ: What are the available loan repayment tenures?\nA: FinBase offers tenure options of 12, 24, 36, 48, and 60 months as detailed in Section 3.",
+    "id": "C0095"
+  },
+  {
+    "document": "FinBase Personal Loans Master Policy & Operational Manual",
+    "file": "sample_5.pdf",
+    "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) > Q010",
+    "page": 11,
+    "text": "FinBase Personal Loans Master Policy & Operational Manual | Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) > Q010\nQ: What processing fee is charged on loan approval?\nA: Under Section 4.2, the processing fee is 1.5% of the sanctioned loan amount + 18% GST (minimum ₹1,000, maximum ₹15,000).",
+    "id": "C0096"
+  },
+  {
+    "document": "FinBase KYC Verification, Compliance & Security Master Document",
+    "file": "sample_6.pdf",
+    "section": "Cover",
+    "page": 1,
+    "text": "FinBase KYC Verification, Compliance & Security Master Document | Cover\nFinBase KYC Verification, Compliance & Security Master Document\nDocument Code: FB-POL-KYC-SEC-2026-V5\nEffective Date: October 1, 2026\nIssuing Authority: FinBase Chief Information Security Officer (CISO) & Legal Compliance\nClassification: Master Regulatory Policy & Security Standards",
+    "id": "C0097"
+  },
+  {
+    "document": "FinBase KYC Verification, Compliance & Security Master Document",
+    "file": "sample_6.pdf",
+    "section": "Section 1: Customer Identification and KYC Tiers",
+    "page": 1,
+    "text": "FinBase KYC Verification, Compliance & Security Master Document | Section 1: Customer Identification and KYC Tiers\nSection 1: Customer Identification and KYC Tiers\n• Minimum KYC (Digital Onboarding):\n• Completed instantly via Aadhaar OTP validation.\n• Monthly credit transaction limit: ₹10,000. Annual cumulative limit: ₹1,00,000.\n• Validity: Strictly valid for 12 months, within which Full Video KYC must be completed to prevent account restriction.\n• Full KYC (Unrestricted):\n• Completed via Video KYC (V-KYC) or in-person verification.\n• Removes all balance and transaction limits; unlocks personal loans, credit cards, and wealth management.",
+    "id": "C0098"
+  },
+  {
+    "document": "FinBase KYC Verification, Compliance & Security Master Document",
+    "file": "sample_6.pdf",
+    "section": "Section 2: Officially Valid Documents (OVD) Accepted",
+    "page": 2,
+    "text": "FinBase KYC Verification, Compliance & Security Master Document | Section 2: Officially Valid Documents (OVD) Accepted\nSection 2: Officially Valid Documents (OVD) Accepted\nIn accordance with RBI Master Directions on KYC, FinBase accepts the following 5 Officially Valid Documents for identity and address\nverification:\n1. Aadhaar Card (Via UIDAI DigiLocker OTP or masked paper e-Aadhaar).\n2. PAN Card (Mandatory for credit cards, personal loans, and deposits exceeding ₹50,000).\n3. Indian Passport (Must be valid and unexpired).\n4. Driving License (Smart card or verifiable DigiLocker document).\n5. Voter ID Card (Issued by the Election Commission of India).",
+    "id": "C0099"
+  },
+  {
+    "document": "FinBase KYC Verification, Compliance & Security Master Document",
+    "file": "sample_6.pdf",
+    "section": "Section 3: Video KYC Process, Timings, and Prerequisites",
+    "page": 2,
+    "text": "FinBase KYC Verification, Compliance & Security Master Document | Section 3: Video KYC Process, Timings, and Prerequisites\nSection 3: Video KYC Process, Timings, and Prerequisites\n• Operating Hours: Video KYC agents are available **Monday through Saturday from 9:00 AM to 8:00 PM IST** (closed on national\nholidays).\n• Prerequisites for the Customer:\n• Original physical PAN card in hand (laminated original card; screenshots or photocopies are strictly rejected).\n• A blank white sheet of paper and a black or blue pen for live on-camera signature capture.\n• High-speed internet connection and active smartphone/laptop camera and microphone.\n• Device geolocation (GPS) must be enabled to verify physical presence within India during the video session.",
+    "id": "C0100"
+  },
+  {
+    "document": "FinBase KYC Verification, Compliance & Security Master Document",
+    "file": "sample_6.pdf",
+    "section": "Section 4: Account Inactivity, Dormancy, and Reactivation",
+    "page": 2,
+    "text": "FinBase KYC Verification, Compliance & Security Master Document | Section 4: Account Inactivity, Dormancy, and Reactivation\nSection 4: Account Inactivity, Dormancy, and Reactivation\n• Inactive Account: An account with no customer-initiated financial transactions for **12 continuous months** is classified as Inactive.\n• Dormant Account: If no customer transactions occur for **24 continuous months**, the account automatically transitions to Dormant\nstatus.\n• Reactivation Procedure: Reactivation cannot be performed over phone support. The customer must complete a 1-minute digital re-KYC\nself-declaration and video verification via the FinBase App.",
+    "id": "C0101"
+  },
+  {
+    "document": "FinBase KYC Verification, Compliance & Security Master Document",
+    "file": "sample_6.pdf",
+    "section": "Section 5: Electronic Fraud & Zero Liability Policy",
+    "page": 2,
+    "text": "FinBase KYC Verification, Compliance & Security Master Document | Section 5: Electronic Fraud & Zero Liability Policy\nSection 5: Electronic Fraud & Zero Liability Policy\nFinBase enforces RBI Customer Protection Guidelines regarding unauthorized electronic banking transactions:\n• Zero Liability (100% Refund):\n• Applies when unauthorized fraud occurs due to contributory negligence, fraud, or deficiency on the part of FinBase.\n• Applies in third-party breaches where the customer notifies FinBase within 3 calendar days of receiving the transaction alert.\n• Limited Liability:\n• If reported between 4 to 7 calendar days, customer liability is capped at ₹5,000 (or transaction value, whichever is lower).\n• Beyond 7 Days:\n• Customer liability is determined based on bank board-approved dispute review and case investigation.",
+    "id": "C0102"
+  },
+  {
+    "document": "FinBase KYC Verification, Compliance & Security Master Document",
+    "file": "sample_6.pdf",
+    "section": "Section 6: Emergency Account & Card Blocking Protocols",
+    "page": 2,
+    "text": "FinBase KYC Verification, Compliance & Security Master Document | Section 6: Emergency Account & Card Blocking Protocols\nSection 6: Emergency Account & Card Blocking Protocols\n• Instant In-App Freeze: Open FinBase App -> Security -> Toggle 'Freeze All Cards' to immediately disable POS, online, and ATM\ntransactions.\n• 24/7 Dedicated Fraud Helpline: Call toll-free **1800-FIN-BASE (1800-346-2273)** or email `fraud-alert@finbase.com`.",
+    "id": "C0103"
+  },
+  {
+    "document": "FinBase KYC Verification, Compliance & Security Master Document",
+    "file": "sample_6.pdf",
+    "section": "Section 7: Information Security Architecture & Telemetry Standards 7",
+    "page": 2,
+    "text": "FinBase KYC Verification, Compliance & Security Master Document | Section 7: Information Security Architecture & Telemetry Standards 7\nSection 7: Information Security Architecture & Telemetry Standards 7\nInformation Security Standard FB-SEC-STD-007 mandates AES-256 encryption at rest and TLS 1.3 encryption in transit.\nAll customer interaction sessions are audited via tamper-evident cryptographic append-only logs.\n• Standard 7.1: Biometric authentication key exchange and hardware security module (HSM) isolation.\n• Standard 7.2: Two-Factor Authentication (2FA) enforcement for transactions above ₹2,000.\n• Standard 7.3: Device binding protocol via cellular SMS cryptographic challenge-response.\n• Standard 7.4: Root and jailbreak detection preventing app execution on compromised operating systems.\n• Standard 7.5: Periodic cyber resilience testing and vulnerability disclosure program.\n• Standard 7.6: Insider threat monitoring and privileged access workstation segregation.\n• Standard 7.7: Incident reporting to Indian Computer Emergency Response Team (CERT-In).\nSecurity Layer Standard Implemented Frequency Audit Body Certification\nData at Rest AES-256 GCM Continuous CERT-In Empaneled ISO 27001\nTLS 1.3 Perfect Forward\nData in Transit Secrecy Continuous External Auditor PCI-DSS V4.0\nMobile App VAPT Static & Dynamic Analysis Monthly Independent Lab OWASP MASVS\nDatabase Access Role Based Zero Trust Real-time Internal SecOps SOC 2 Type II",
+    "id": "C0104"
+  },
+  {
+    "document": "FinBase KYC Verification, Compliance & Security Master Document",
+    "file": "sample_6.pdf",
+    "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100) > Q001",
+    "page": 8,
+    "text": "FinBase KYC Verification, Compliance & Security Master Document | Section 23: KYC & Security FAQ Directory (Items 1 - 100) > Q001\nQ: What documents are required to complete Video KYC verification?\nA: Under Section 3, you need your original physical PAN card, a blank white sheet of paper, and a blue/black pen for live signature capture, with GPS enabled in India.",
+    "id": "C0105"
+  },
+  {
+    "document": "FinBase KYC Verification, Compliance & Security Master Document",
+    "file": "sample_6.pdf",
+    "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100) > Q002",
+    "page": 8,
+    "text": "FinBase KYC Verification, Compliance & Security Master Document | Section 23: KYC & Security FAQ Directory (Items 1 - 100) > Q002\nQ: What are the operating hours for Video KYC agents?\nA: Under Section 3, Video KYC agents are available Monday through Saturday from 9:00 AM to 8:00 PM IST (excluding national holidays).",
+    "id": "C0106"
+  },
+  {
+    "document": "FinBase KYC Verification, Compliance & Security Master Document",
+    "file": "sample_6.pdf",
+    "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100) > Q003",
+    "page": 8,
+    "text": "FinBase KYC Verification, Compliance & Security Master Document | Section 23: KYC & Security FAQ Directory (Items 1 - 100) > Q003\nQ: When does an account become dormant due to inactivity?\nA: Under Section 4, an account becomes Inactive after 12 continuous months of no customer transactions, and becomes Dormant after 24 continuous months.",
+    "id": "C0107"
+  },
+  {
+    "document": "FinBase KYC Verification, Compliance & Security Master Document",
+    "file": "sample_6.pdf",
+    "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100) > Q004",
+    "page": 8,
+    "text": "FinBase KYC Verification, Compliance & Security Master Document | Section 23: KYC & Security FAQ Directory (Items 1 - 100) > Q004\nQ: What is the customer liability policy if fraud is reported within 3 days?\nA: Under Section 5, customers have Zero Liability (100% refund) if third-party electronic fraud is reported within 3 calendar days of receiving the transaction alert.",
+    "id": "C0108"
+  },
+  {
+    "document": "FinBase KYC Verification, Compliance & Security Master Document",
+    "file": "sample_6.pdf",
+    "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100) > Q005",
+    "page": 9,
+    "text": "FinBase KYC Verification, Compliance & Security Master Document | Section 23: KYC & Security FAQ Directory (Items 1 - 100) > Q005\nQ: What is the emergency helpline number to report fraud or freeze my cards?\nA: Under Section 6, the 24/7 toll-free fraud helpline is 1800-FIN-BASE (1800-346-2273) or email fraud-alert@finbase.com.",
+    "id": "C0109"
+  },
+  {
+    "document": "FinBase KYC Verification, Compliance & Security Master Document",
+    "file": "sample_6.pdf",
+    "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100) > Q006",
+    "page": 9,
+    "text": "FinBase KYC Verification, Compliance & Security Master Document | Section 23: KYC & Security FAQ Directory (Items 1 - 100) > Q006\nQ: What Officially Valid Documents (OVD) are accepted for KYC?\nA: Under Section 2, FinBase accepts 5 OVDs: Aadhaar Card, PAN Card, Passport, Driving License, and Voter ID Card.",
+    "id": "C0110"
+  },
+  {
+    "document": "FinBase KYC Verification, Compliance & Security Master Document",
+    "file": "sample_6.pdf",
+    "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100) > Q007",
+    "page": 9,
+    "text": "FinBase KYC Verification, Compliance & Security Master Document | Section 23: KYC & Security FAQ Directory (Items 1 - 100) > Q007\nQ: What is the transaction limit on a Minimum KYC account?\nA: Under Section 1, Minimum KYC accounts have a monthly credit limit of ₹10,000 and an annual limit of ₹1,00,000, valid for 12 months.",
+    "id": "C0111"
+  },
+  {
+    "document": "FinBase KYC Verification, Compliance & Security Master Document",
+    "file": "sample_6.pdf",
+    "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100) > Q008",
+    "page": 9,
+    "text": "FinBase KYC Verification, Compliance & Security Master Document | Section 23: KYC & Security FAQ Directory (Items 1 - 100) > Q008\nQ: Can I complete Video KYC using a scanned soft copy of my PAN card?\nA: No. Under Section 3, you must show the original physical PAN card to the camera. Photocopies or digital scans on screens are strictly rejected.",
+    "id": "C0112"
+  },
+  {
+    "document": "FinBase KYC Verification, Compliance & Security Master Document",
+    "file": "sample_6.pdf",
+    "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100) > Q009",
+    "page": 9,
+    "text": "FinBase KYC Verification, Compliance & Security Master Document | Section 23: KYC & Security FAQ Directory (Items 1 - 100) > Q009\nQ: How can I reactivate my dormant bank account?\nA: Under Section 4, you can reactivate your account by completing an in-app digital re-KYC self-declaration and a 1-minute video verification.",
+    "id": "C0113"
+  },
+  {
+    "document": "FinBase KYC Verification, Compliance & Security Master Document",
+    "file": "sample_6.pdf",
+    "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100) > Q010",
+    "page": 9,
+    "text": "FinBase KYC Verification, Compliance & Security Master Document | Section 23: KYC & Security FAQ Directory (Items 1 - 100) > Q010\nQ: When is Two-Factor Authentication (2FA) mandatory?\nA: Under Section 7, 2FA is mandatory for all outward fund transfers and card transactions exceeding ₹2,000.",
+    "id": "C0114"
+  }
+]
